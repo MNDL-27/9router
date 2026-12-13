@@ -20,38 +20,172 @@ tests/translator/claude-kiro-direct.test.js :: Claude → Kiro (direct route) ma
 tests/translator/claude-kiro-direct.test.js :: Claude → Kiro (direct route) normalizes an unsupported Kiro intensity suffix while preserving agentic behavior
 tests/translator/claude-kiro-direct.test.js :: Claude → Kiro (direct route) sends Claude system as top-level systemPrompt and keeps a user-content fallback
 tests/translator/golden-request.test.js :: GOLDEN request: OpenAI → Claude full body (system/image/tool/tool_result)
+tests/translator/golden-request.test.js :: GOLDEN request: OpenAI → Claude reasoning_effort → adaptive output_config (claude 4.6+)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) af → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) alicodeintl → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) alimsintl → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) alitpintl → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) aq → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) arena → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) ark → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) atlascloud → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) bedrock → headers (apiKey / oauth)
-tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) bedrock-xai → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) brx → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cbai → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cbcn → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) ccode → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cf → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cg → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cheaperinference → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) claude → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cline → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) clinepass → headers (apiKey / oauth)
-tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) codebuddy-intl → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cpw → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) cw → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) deepinfra → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) deeprelay → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) dothoosh → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) dsw → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) dv → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) experiential → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) freebuffcode → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) freepi → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) gcli → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) gfree → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) glmcn → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) gweb → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) jetbrains → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kgw → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kimi → headers (apiKey / oauth)
-tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) minimax-code → headers (apiKey / oauth)
-tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) minimax-code-global → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kweb → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) lightning → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) mimo → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) minimaxcn → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) mm → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) mmf → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) mmg → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) mu → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) nararoute → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) notionw → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) nous → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) novita → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) oc2 → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) ocz → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) odg → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) opper → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) orcarouter → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) pa → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) qdcn → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) qwencloud → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) river → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) scaleway → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) sensenova → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) sensenovaintl → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) synthetic → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) uc → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) vercel → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) wafer → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) wandb → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) xkiro → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) ybw → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) zcode → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) zenmux → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) zw → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) af → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) alicodeintl → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) alimsintl → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) alitpintl → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) aq → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) arena → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) ark → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) atlascloud → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) bedrock → url (stream + non-stream)
-tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) bedrock-xai → url (stream + non-stream)
-tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) codebuddy-intl → url (stream + non-stream)
-tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) minimax-code → url (stream + non-stream)
-tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) minimax-code-global → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) brx → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cbai → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cbcn → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) ccode → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cf → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cg → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cheaperinference → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cpw → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) cw → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) deepinfra → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) deeprelay → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) dothoosh → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) dsw → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) dv → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) experiential → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) freebuffcode → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) freepi → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) gcli → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) gfree → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) glmcn → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) gweb → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) jetbrains → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) kgw → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) kweb → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) lightning → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) mimo → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) minimaxcn → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) mm → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) mmf → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) mmg → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) mu → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) nararoute → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) notionw → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) nous → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) novita → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) oc2 → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) ocz → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) odg → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) opper → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) orcarouter → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) pa → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) qdcn → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) qwencloud → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) river → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) scaleway → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) sensenova → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) sensenovaintl → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) synthetic → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) uc → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) vercel → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) wafer → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) wandb → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) xkiro → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) ybw → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) zcode → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) zenmux → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) zw → url (stream + non-stream)
 tests/translator/thinking-unified.test.js :: applyThinking per provider format GLM-5.2 also gets reasoning_effort (supported from 5.2 onward)
 tests/unit/account-fallback-4xx.test.js :: checkFallbackError - request-scoped vs account-scoped failures does not cool the account down for a 400 caused by the request
-tests/unit/aggregator-providers-batch.test.js :: batch invariants keeps every registry id unique
-tests/unit/alibaba-token-plan-provider.test.js :: Alibaba Token Plan provider keeps every registry id unique after adding the provider
+tests/unit/aggregator-providers-batch.test.js :: 'agnes' provider is registered with the expected category and base URL
+tests/unit/aggregator-providers-batch.test.js :: Atria Dawn specifics pins the single documented preview model
+tests/unit/aggregator-providers-batch.test.js :: provider icons ships a /public/providers/{id}.png for every provider in the batch
+tests/unit/agnes-model-seeds.test.js :: agnes registry model seeds declares the four 2.5/3.0 models
 tests/unit/antigravity-mitm.test.js :: Antigravity MITM model handling flags the out-of-box agent/Default model mandatory
+tests/unit/antigravity-oauth-client.test.js :: antigravity oauth client (deduped) src oauth.js imports shared client + keeps full shape
+tests/unit/antigravity-retry-hook.test.js :: antigravity computeRetryDelay hook (D3) buildHeaders matches official IDE stream headers
+tests/unit/antigravity-retry-hook.test.js :: antigravity computeRetryDelay hook (D3) registry uses the daily IDE cloudcode host and user agent
 tests/unit/antigravity-tier-claude55.test.js :: antigravity catalogue: Claude 5.5 is not offered lists no Claude 5.5 model for antigravity
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration AddApiKeyModal.js registers useTaskStore for bulk key imports
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration BulkImportCodexModal.js registers useTaskStore for accounts import
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration BulkImportGrokCliModal.js registers useTaskStore for grok accounts import
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration profile/page.js registers useTaskStore for backup and import operations
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration providers/[id]/page.js registers useTaskStore for Qoder and Cline model imports
-tests/unit/bell-all-loading.test.js :: bell all loading tasks integration providers/page.js registers useTaskStore for batch testing
-tests/unit/bell-done.test.js :: (suite)
+tests/unit/antigravity-usage-headers.test.js :: Antigravity usage headers uses the official IDE user agent and omits router-only source headers
+tests/unit/antigravity-weekly-quota.test.js :: fetchAntigravityWeeklyQuota sends correct headers and body
+tests/unit/api-key-cost-guard.test.js :: API key daily cost limit enforces only the selected kind, and switching kind switches the budget
+tests/unit/api-key-limit-picker.test.js :: key editor: limit type is a card picker, not a dropdown uses an icon per kind, so the choice is not read by text alone
+tests/unit/bedrock-provider.test.js :: Bedrock dashboard capability flags declares the AWS credential form and API-key substitute on EVERY Bedrock entry
+tests/unit/bell-done.test.js :: every row in the panel can be dismissed the X is a sibling of the row button, never nested in it
+tests/unit/bell-done.test.js :: the bell carries a running indicator shows a green dot on the trigger while anything runs
+tests/unit/bell-done.test.js :: the bell marks a completed run as completed renders a finished row in the success tone, with a check
+tests/unit/changelog-category-style.test.js :: (suite)
+tests/unit/changelog-section-rules.test.js :: (suite)
+tests/unit/changelog-version-metadata.test.js :: changelog version commit metadata keeps model, runtime, and dependency release numbers out of changelog copy
+tests/unit/changelog-version-metadata.test.js :: changelog version commit metadata keeps product release numbers out of changelog headings
+tests/unit/claude-cloaking.test.js :: advertises a Claude Code version accepted by Fable 5.1
+tests/unit/claude-header-forwarding.test.js :: DefaultExecutor.buildHeaders() - claude provider uses static provider defaults when no model is given
 tests/unit/claude-header-forwarding.test.js :: proxyAwareFetch - api.anthropic.com routing routes api.anthropic.com to gotScraping (non-streaming) and returns ok response
 tests/unit/cli-connect.test.js :: connect run() each tool inherits its OWN server model, falling back to OpenCode's
 tests/unit/cline-free-tier-models.test.js :: cline-free namespace pricing still bills the paid twin at its published rate
-tests/unit/codex-gpt6-lite.test.js :: Codex GPT-6 Sol/Luna transport sends the Lite shape and header in the actual outbound request
+tests/unit/codebuddy-intl-identity-4946.test.js :: cbai outbound identity (#4946) no stale identity left behind does not mention the old IDE identity
 tests/unit/codex-image-fetch.test.js :: CodexExecutor image handling execute() prefetches images before sending to upstream
 tests/unit/codex-image-fetch.test.js :: CodexExecutor image handling fetches 1MB remote image and inlines it as base64 data URI
 tests/unit/codex-image-usage-persistence.test.js :: Codex image usage persistence does not persist fabricated usage when upstream usage is absent
@@ -59,9 +193,12 @@ tests/unit/codex-image-usage-persistence.test.js :: Codex image usage persistenc
 tests/unit/codex-refresh-token.test.js :: Codex Refresh Token getRefreshLeadMs (early refresh config) should return provider-specific lead time for OAuth providers
 tests/unit/combo-autoswitch.test.js :: detectRequiredCapabilities web_search tool -> search
 tests/unit/combo-autoswitch.test.js :: reorderByCapabilities keeps order when no model matches
+tests/unit/commandcode-cache-continuity.test.js :: openaiToCommandCodeRequest — threadId is stable per conversation keeps the same threadId across turns of one conversation
 tests/unit/commandcode-to-openai.test.js :: commandcode-to-openai - error event stringifies object errors so client sees readable message
-tests/unit/context-install.test.js :: (suite)
 tests/unit/cursor-models.test.js :: Cursor live model catalog fetches the account-specific catalog and caches it
+tests/unit/custom-plugin-persona-injection.test.js :: custom plugin → persona injection changes the composed persona when Adaptive Thinking is enabled for the model
+tests/unit/custom-plugin-persona-injection.test.js :: custom plugin → persona injection does not stack a second copy of the instruction on a repeated run
+tests/unit/custom-plugin-persona-injection.test.js :: custom plugin → persona injection injects into body.system on the Claude wire shape
 tests/unit/dashboard-guard.test.js :: dashboard guard local-only access allows local-only route on loopback when requireLogin=false
 tests/unit/dashboard-guard.test.js :: dashboard guard local-only access allows local-only route with valid CLI token
 tests/unit/dashboard-guard.test.js :: dashboard guard local-only access rejects local-only route from non-loopback host without CLI token
@@ -84,23 +221,36 @@ tests/unit/dashboard-guard.test.js :: dashboard guard public LLM API access reje
 tests/unit/dashboard-guard.test.js :: dashboard guard public LLM API access rejects remote codex rewrite without API key
 tests/unit/dashboard-guard.test.js :: dashboard guard public LLM API access rejects remote rewritten beta public LLM API without API key
 tests/unit/dashboard-guard.test.js :: dashboard guard public LLM API access rejects remote rewritten public LLM API without API key
-tests/unit/dashboard-six.test.js :: (suite)
 tests/unit/db-concurrent.test.js :: DB Concurrency - atomic safety 100 parallel saveRequestUsage → no count loss
 tests/unit/db-concurrent.test.js :: DB Concurrency - atomic safety daily summary aggregates correctly under parallel writes
 tests/unit/db-concurrent.test.js :: DB Concurrency - atomic safety mixed concurrent: usage + details + connections + aliases
-tests/unit/db-driver-chain.test.js :: Driver fallback chain falls back to sql.js when both native drivers unavailable
+tests/unit/db-migration-drop-prd.test.js :: drop prd builder leftovers (migration 004) appends to the chain after 003 and stamps a fresh DB at 4
+tests/unit/db-migration-drop-prd.test.js :: drop prd builder leftovers (migration 004) purges PRD storage from an existing install and leaves other scopes alone
+tests/unit/db-sqlite-vs-lowdb.test.js :: DB SQLite layer - public API parity apiKeys: create/get/validate/delete
 tests/unit/devin-cli-executor.test.js :: DevinCliExecutor ACP session/new does not set XDG_CONFIG_HOME when DEVIN_MCP_SERVERS is absent
 tests/unit/dynamic-free-models.test.js :: fetchSuggestedModelsServer keeps the free-model predicate stable for known ids
 tests/unit/dynamic-free-models.test.js :: fetchSuggestedModelsServer returns filtered live models when upstream answers
 tests/unit/embeddings.cloud.test.js :: (suite)
-tests/unit/fish-audio-tts.test.js :: Fish Audio TTS provider keeps registry ids and aliases unique
+tests/unit/executor-const-guard.test.js :: OpenCode Free endpoint routing routes Muse Spark to /responses and every other model to /chat/completions
 tests/unit/force-stream-config.test.js :: forceStream provider config keeps forced-stream providers streaming for JSON clients when body.stream is false
 tests/unit/force-stream-config.test.js :: forceStream provider config keeps forced-stream providers streaming for JSON clients when body.stream is undefined
+tests/unit/gemini-36-integration.test.js :: Gemini Cloud Code endpoint isolation uses the prod cloudcode host for Antigravity discovery but daily for chat
+tests/unit/gemini-web-tools.test.js :: gweb registry and models lists only current Gemini Web models supported by the executor
+tests/unit/gemini-web-tools.test.js :: gweb registry and models resolves all registry models to active hexes and correct thinking mode
+tests/unit/glm-oauth.test.js :: glm registry entry (dual-auth) keeps the direct api.z.ai anthropic transport (no separate gateway)
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics bypasses token savers when requested by the client
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics does not warn about healthy message compression when tools dominate the body
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics logs why Headroom was skipped on chat completions
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics masks credentials and query strings in Headroom endpoint diagnostics
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics scrubs credentials and query strings from Headroom fetch errors
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics sends Headroom-compressed messages to the provider executor
+tests/unit/headroom-chat-core.test.js :: handleChatCore Headroom diagnostics warns when Headroom reports savings but messages barely shrink
 tests/unit/image-fetch-hardening.test.js :: fetchImageAsBase64 hardening accepts valid PNG from public host
 tests/unit/kimchi-strip-reasoning.test.js :: (suite)
 tests/unit/kimchi.test.js :: (suite)
 tests/unit/kiro-terminal-integrity.test.js :: Kiro terminal integrity recovery bounds the retry HTTP error body
 tests/unit/kiro-terminal-integrity.test.js :: Kiro terminal integrity recovery surfaces retry HTTP failures as SSE after heartbeat commits headers
+tests/unit/llmtr-provider.test.js :: LLMTR provider keeps a first-party llmtr/ id behind the provider segment
 tests/unit/local-request-peer-trust-3294.test.js :: peer header trust accepts the legacy Host fallback only in development
 tests/unit/local-request-peer-trust-3294.test.js :: peer header trust blocks spoofed local-only routes that would otherwise spawn processes
 tests/unit/local-request-peer-trust-3294.test.js :: peer header trust keeps serving a genuinely local request stamped by the wrapper
@@ -119,9 +269,22 @@ tests/unit/local-request-peer-trust-3294.test.js :: peer header trust treats ::F
 tests/unit/local-request-peer-trust-3294.test.js :: peer header trust treats ::ffff:127.0.0.1 as a loopback peer
 tests/unit/local-request-peer-trust-3294.test.js :: peer header trust treats [::1] as a loopback peer
 tests/unit/mimo-free.live.test.js :: MiMo Free anti-abuse gate (live) chat WITH Chrome User-Agent → 200
-tests/unit/model-import.test.js :: (suite)
-tests/unit/notification-links.test.js :: (suite)
-tests/unit/nous-provider.test.js :: Nous Research provider resolves the provider's public names without alias collisions
+tests/unit/mimo-free.live.test.js :: MiMo Free bootstrap (live) bootstrap returns 200 with JWT
+tests/unit/mimo-single-entry.test.js :: mimo free channel has a single registry entry mimo-auto is published once, under mimocode
+tests/unit/mimo-single-entry.test.js :: mimo free channel has a single registry entry no registry entry publishes mimo-auto under the retired mmf alias
+tests/unit/mimo-single-entry.test.js :: mimo free channel has a single registry entry only one MiMo free label reaches the usage provider list
+tests/unit/mimo-single-entry.test.js :: mimo free channel has a single registry entry the retired mmfree entry is gone from the registry
+tests/unit/modal-height.test.js :: Modal: the panel owns the height budget caps the panel and lays it out as a column
+tests/unit/model-editor-bulk.test.js :: model-editor bulk edit refuses a field that is not bulk editable
+tests/unit/model-import.test.js :: the model list fetch cannot hang the panel every direct outbound read races a fixed budget
+tests/unit/model-select-deactivated-provider.test.js :: ModelSelectModal source verification for deactivated providers fetches /api/providers on modal open
+tests/unit/nace-systemone-provider.test.js :: Nace Drex System One provider lists drex-max and drex-v2.0 as System One models
+tests/unit/neobrutalism-landing.test.js :: (suite)
+tests/unit/no-emoji-ui.test.js :: no built-in emoji in the UI surface uses styled icons instead of emoji glyphs
+tests/unit/noauth-proxy-fallback.test.js :: noauth proxy fallback & opencode family formats opencodeFamilyFormats matches deepseek family models
+tests/unit/nous-provider-routes.test.js :: Nous route wiring (API key + OAuth) distinguishes rejected keys from inconclusive non-success responses
+tests/unit/nous-provider-routes.test.js :: Nous route wiring (API key + OAuth) validates a new key through chat rather than the public models endpoint
+tests/unit/nous-provider.test.js :: Nous Research provider is registered with dual OAuth (Device Code) + API-key authentication in freeTier
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import extracts tokens using exact keys
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import falls back to fuzzy key matching on macOS when exact keys are missing
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import linux uses single hardcoded path and original error message
@@ -130,6 +293,7 @@ tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import returns not-found when no macOS cursor db paths are accessible
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import unsupported platform returns 400
 tests/unit/oauth-cursor-auto-import.test.js :: GET /api/oauth/cursor/auto-import unwraps JSON-encoded string values
+tests/unit/ollama-web-fetch-provider.test.js :: Ollama Cloud web fetch provider registers web fetch on the existing Ollama Cloud connection
 tests/unit/openai-to-claude.test.js :: openaiToClaudeResponse omits empty Read pages tool argument before emitting Claude input deltas
 tests/unit/openai-to-commandcode.test.js :: openaiToCommandCodeRequest - native image blocks maps Claude/OpenAI base64 image source to a data-URI image block
 tests/unit/openai-to-commandcode.test.js :: openaiToCommandCodeRequest - native image blocks maps OpenAI image_url data URI to CommandCode {type:image,image,mimeType}
@@ -152,9 +316,9 @@ tests/unit/openai-to-kiro.test.js :: openaiToKiroRequest thinking budget normali
 tests/unit/openai-to-kiro.test.js :: openaiToKiroRequest thinking budget normalizes unsupported Kiro intensity suffix for glm-5-thinking-agentic(medium)
 tests/unit/openai-to-kiro.test.js :: openaiToKiroRequest thinking budget uses Claude thinking.budget_tokens as max_thinking_length
 tests/unit/openai-to-kiro.test.js :: openaiToKiroRequest thinking budget uses the default budget for synthetic -thinking models with no explicit config
-tests/unit/opencode-freetier-direct-replay.test.js :: proxied 403 FreeTierError replays direct (#4983) replays once on the direct egress and returns its 200
-tests/unit/opencode-go-session.test.js :: chatCore provider session forwarding passes the original provider session and client tool on initial and retry execution
-tests/unit/perplexity-web.test.js :: (suite)
+tests/unit/perplexity-web.test.js :: PerplexityWebExecutor.execute injects body.tools into query_str instructions
+tests/unit/ping-timeout.test.js :: model probe budget treats web-cookie providers as empty set (all removed)
+tests/unit/provider-display-split.test.js :: provider display split (E1) Cloudflare exposes API-key authentication on its free-tier card
 tests/unit/request-details-tab.test.js :: API route contract - validation boundary page=-5 → 400
 tests/unit/request-details-tab.test.js :: API route contract - validation boundary page=0 → 400 (guard now reachable after NaN-check fix)
 tests/unit/request-details-tab.test.js :: API route contract - validation boundary pageSize=101 → 400
@@ -163,6 +327,7 @@ tests/unit/request-details-tab.test.js :: API route contract - validation bounda
 tests/unit/request-details-tab.test.js :: backupDbLite - excludes requestDetails, keeps critical data backup file omits requestDetails rows but keeps other tables
 tests/unit/request-details-tab.test.js :: getDistinctProviders - providers route (no full-row parse) returns unique provider list without parsing data blobs
 tests/unit/request-details-tab.test.js :: request details - tab crash-risk cases oversized field → stored truncated + reparseable (no circular)
+tests/unit/rtk-cursor-pretranslate.test.js :: token savers on Cursor (pre-translate RTK) compresses role:tool git diffs before openai→cursor rewrite, then injects Headroom/Caveman/Ponytail
 tests/unit/security-audit.test.js :: AUDIT-001: Synchronous restart guard mitmIsRestarting should be reset on max-restarts early return
 tests/unit/security-audit.test.js :: AUDIT-001: Synchronous restart guard mitmIsRestarting should be set before first await expression
 tests/unit/security-audit.test.js :: AUDIT-002: API key masking byApiKey object keys should use masked key, not raw key
@@ -176,9 +341,6 @@ tests/unit/security-audit.test.js :: AUDIT-004: Atomic lock file for MITM startu
 tests/unit/security-audit.test.js :: AUDIT-018: XSS escaping in OAuth callback should escape ampersand, angle brackets, and quotes
 tests/unit/security-audit.test.js :: AUDIT-018: XSS escaping in OAuth callback should use safeMessage in rendered HTML, not raw message
 tests/unit/security-audit.test.js :: AUDIT-018: XSS escaping in OAuth callback source should contain escapeHtml function
-tests/unit/shutdown-gate.test.js :: (suite)
-tests/unit/sidebar-usage-ownedby.test.js :: security log entry is visible to the administrator keeps password sessions and refuses key sessions
-tests/unit/studio-banner-update.test.js :: banner: cancel, background, and shared look the proxy import runs store-driven under an abort controller
 tests/unit/studio-combo-target.test.js :: studio combo guard unit detects a studio reaching back into the combo being saved
 tests/unit/studio-combo-target.test.js :: studio combo guard unit ignores provider/model members that cannot form a cycle
 tests/unit/studio-combo-target.test.js :: studio combo guard unit rejects a combo that directly contains the studio name
@@ -186,29 +348,45 @@ tests/unit/studio-combo-target.test.js :: studio combo guard unit rejects an ind
 tests/unit/studio-combo-target.test.js :: studio to combo resolution keeps an old provider/model backup importable
 tests/unit/studio-combo-target.test.js :: studio to combo resolution keeps resolving a legacy provider target unchanged
 tests/unit/studio-combo-target.test.js :: studio to combo resolution stores a combo target and resolves it as a combo at runtime
+tests/unit/studio-model-naming.test.js :: per-key model visibility hides every model a restricted key would be refused
 tests/unit/suggested-models-sync.test.js :: suggested-models route durability falls back to built-in models only when nothing was ever synced
 tests/unit/suggested-models-sync.test.js :: suggested-models route durability prefers the synced copy over an empty upstream answer
 tests/unit/suggested-models-sync.test.js :: suggested-models route durability serves the live list untouched when upstream answers
 tests/unit/suggested-models-sync.test.js :: suggested-models route durability serves the synced copy flagged stale when upstream is unreachable
-tests/unit/theme-modes.test.js :: theme mode contract applies dark as plain .dark and glass as .dark.glass
-tests/unit/theme-modes.test.js :: theme mode contract degrades an unknown persisted value to the glass default
-tests/unit/theme-modes.test.js :: theme mode contract re-applies the persisted mode on init (page reload path)
-tests/unit/theme-modes.test.js :: theme mode contract toggles between the two modes starting from the glass default
+tests/unit/theme-modes.test.js :: theme mode contract applies neobrutalism and removes the former dark/glass markers
+tests/unit/theme-modes.test.js :: theme mode contract locks theme strictly to neobrutalism on setTheme
+tests/unit/theme-modes.test.js :: theme mode contract only knows Neobrutalism as the active theme ID
+tests/unit/theme-modes.test.js :: theme mode contract setServerTheme ensures neobrutalism is active
+tests/unit/theme-modes.test.js :: theme mode contract toggleTheme always returns the locked neobrutalism theme
 tests/unit/theme-security-log.test.js :: security log: sign-ins, refusals and probes are recorded and flagged both API routes stay closed to key sessions
 tests/unit/theme-security-log.test.js :: security log: sign-ins, refusals and probes are recorded and flagged the page colours breaches red and stays reachable
 tests/unit/theme-security-log.test.js :: security log: sign-ins, refusals and probes are recorded and flagged the sidebar lists Security Log and the admin gate keeps it closed to keys
-tests/unit/tokenharbor-provider.test.js :: Token Harbor provider keeps every registry id unique after adding tokenharbor
+tests/unit/theme-security-log.test.js :: theme: the site-wide mode is a password-session setting GET /api/theme answers one value and never leaks the rest
+tests/unit/theme-security-log.test.js :: theme: the site-wide mode is a password-session setting defaults the site to neobrutalism in settings
+tests/unit/theme-security-log.test.js :: theme: the site-wide mode is a password-session setting the neobrutalism theme is locked without per-browser persistence
+tests/unit/tool-calling-bridge.test.js :: tool calling bridge — dispatch keeps a native tool lane intact
+tests/unit/tool-calling-bridge.test.js :: tool calling bridge — dispatch rewrites a browser-session model, which has no tools lane at all
 tests/unit/translator-helpers-edge.test.js :: normalizeClaudePassthrough - haiku adaptive thinking (docs 11 §1) hoists mid-conversation system messages into top-level system
 tests/unit/translator-request-normalization.test.js :: request normalization claudeToOpenAIRequest flattens text-only content arrays into string
 tests/unit/translator-request-normalization.test.js :: request normalization filterToOpenAIFormat flattens text-only arrays to string
 tests/unit/translator-request-normalization.test.js :: request normalization parseSSELine supports provider raw NDJSON stream lines
 tests/unit/translator-request-normalization.test.js :: request normalization translateRequest keeps /v1/messages Claude->OpenAI text payloads string-safe
-tests/unit/update-banner-anim.test.js :: (suite)
-tests/unit/usage-charts.test.js :: OverviewCards trend wiring maps each card to its own series, including cached
-tests/unit/usage-charts.test.js :: OverviewCards trend wiring renders a trend only when there is one to render
-tests/unit/usage-charts.test.js :: OverviewCards trend wiring stays usable before trends arrive
-tests/unit/usage-charts.test.js :: smart empty states Recent Requests offers a next step when empty
-tests/unit/venice-provider.test.js :: Venice AI provider keeps every registry id unique after adding venice
+tests/unit/ui-icons-and-changelog.test.js :: changelog: release cards use date-only titles keeps a release number out of the rendered title
+tests/unit/ui-icons-and-changelog.test.js :: changelog: release cards use date-only titles keeps dated fork entries free of product release labels
+tests/unit/ui-icons-and-changelog.test.js :: changelog: release cards use date-only titles keeps each changelog entry in its own card instead of merging by date
+tests/unit/ui-icons-and-changelog.test.js :: changelog: release cards use date-only titles keeps fork and upstream changelog sources distinct
+tests/unit/ui-icons-and-changelog.test.js :: changelog: release cards use date-only titles styles the changelog with the neobrutalism system and supports Escape
+tests/unit/ui-icons-and-changelog.test.js :: dashboard workspace positioning locks the UI to the neobrutalism design system across shared surfaces
+tests/unit/ui-icons-and-changelog.test.js :: dashboard workspace positioning matches the notification bell hit area to the adjacent 40px header control
+tests/unit/ui-icons-and-changelog.test.js :: dashboard workspace positioning uses clear comparison language and a balanced responsive model picker
+tests/unit/ui-icons-and-changelog.test.js :: icon subset: 114 KB instead of the 3.96 MB package font covers the menu and model-picker icons
+tests/unit/update-banner-anim.test.js :: update banner animation re-keys the banner on route change, replaying the entrance animation
+tests/unit/update-banner-anim.test.js :: update banner animation swaps to a real transition while closing (the keyframe fills forwards)
+tests/unit/v1-model-multimodality.test.js :: connected provider model modalities lists a multi-modality Gemini model once under both chat and STT filters
 tests/unit/windsurf-executor.test.js :: WindsurfExecutor class PROVIDERS.windsurf baseUrl is the chat endpoint (registry in sync)
 tests/unit/windsurf-executor.test.js :: WindsurfExecutor class buildUrl returns the GetChatMessage endpoint
 tests/unit/windsurf-executor.test.js :: WindsurfExecutor class constructor wires config from PROVIDERS.windsurf
+tests/unit/zcode-provider.test.js :: zcode executor folds system-role messages into the top-level system prompt
+tests/unit/zcode-provider.test.js :: zcode executor sends a UUIDv7 x-query-id like the desktop client
+tests/unit/zcode-provider.test.js :: zcode executor uses Bearer-only 3.16.3 auth and injects the ZCode system prompt for the start lane
+tests/unit/zcode-provider.test.js :: zcode plan selection mints a project access token for an active coding plan
