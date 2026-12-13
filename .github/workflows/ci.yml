@@ -35,6 +35,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -81,6 +83,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -146,7 +150,17 @@ jobs:
           test "$login_code" != "503"
 
       - name: Pack the standalone bundle
-        run: tar -czf "$RUNNER_TEMP/9router-standalone.tar.gz" -C .next/standalone .
+        run: |
+          set -eu
+          # Next's standalone tracer can copy the checkout's .git directory into
+          # the bundle. Exclude it so the Actions credential header persisted by
+          # checkout can never be shipped in the deployable artifact.
+          tar --exclude='./.git' -czf "$RUNNER_TEMP/9router-standalone.tar.gz" -C .next/standalone .
+          tar -tzf "$RUNNER_TEMP/9router-standalone.tar.gz" > "$RUNNER_TEMP/9router-standalone-files.txt"
+          if grep -Eq '^\./\.git(/|$)' "$RUNNER_TEMP/9router-standalone-files.txt"; then
+            echo "standalone bundle unexpectedly contains .git metadata" >&2
+            exit 1
+          fi
 
       - name: Upload the standalone bundle
         uses: actions/upload-artifact@v4
@@ -167,6 +181,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: docker/setup-buildx-action@v3
 
