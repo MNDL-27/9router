@@ -691,7 +691,99 @@ export async function refreshTraeToken(refreshToken, credentials, log) {
 // No refresh possible - re-login required when token expires/revoked.
 // Mirrors cursor/kilocode null-refresh pattern.
 export function refreshZedToken() {
-  return null;
+return null;
+}
+// GLM (Zhipu) OAuth issues no refresh_token grant - when the access token expires
+// the user must re-login (see src/lib/oauth/providers/glm.js header). Returning
+// null signals "unrecoverable / re-auth required" to the refresh callers.
+export async function refreshGlmToken(refreshToken, credentials, log) {
+log?.info?.("TOKEN_REFRESH", "glm: no refresh_token grant - re-login required to obtain a new token");
+return null;
+}
+// ZCode credentials hold no refresh_token (the OAuth flow stores only the zcode JWT
+// plus the Z.AI business token). Rotation is handled by the executor itself via
+// refreshCredentials -> refreshZcodeJwt(open-sse/services/zcodePlan.js), so the
+// generic refresh path has nothing to do here.
+export async function refreshZcodeToken(refreshToken, credentials, log) {
+log?.info?.("TOKEN_REFRESH", "zcode: refresh handled by executor (refreshZcodeJwt) - skipping generic refresh");
+return null;
+}
+// JetBrains (grazie/junie/jb): standard OAuth2 refresh_token grant against the
+// account endpoint, then re-provision the Grazie-Lite JWT the executor actually
+// sends as its bearer (providerSpecificData.grazieJwt || accessToken).
+const JETBRAINS_TOKEN_URL = "https://oauth.account.jetbrains.com/oauth2/token";
+const JETBRAINS_CLIENT_ID = "junie-cli";
+const JETBRAINS_AI_BASE = "https://api.jetbrains.ai";
+async function provisionGrazieLiteJwt(idToken, log) {
+try {
+const liteRes = await fetch(`${JETBRAINS_AI_BASE}/auth/jetbrains-jwt/license/obtain/grazie-lite`, {
+method: "POST",
+headers: { Authorization: `Bearer ${idToken}`, "Content-Type": "application/json", Accept: "application/json" },
+body: "{}",
+signal: AbortSignal.timeout(15000),
+});
+if (!liteRes.ok) return null;
+const liteJson = await liteRes.json();
+const licenseId = liteJson?.license?.licenseId || null;
+let grazieJwt = liteJson?.token || null;
+if (!grazieJwt && licenseId) {
+const pRes = await fetch(`${JETBRAINS_AI_BASE}/auth/jetbrains-jwt/provide-access/license/v2`, {
+method: "POST",
+headers: { Authorization: `Bearer ${idToken}`, "Content-Type": "application/json", Accept: "application/json" },
+body: JSON.stringify({ licenseId }),
+signal: AbortSignal.timeout(15000),
+});
+if (pRes.ok) {
+const pData = await pRes.json().catch(() => null);
+grazieJwt = pData?.token || null;
+}
+}
+return grazieJwt;
+} catch (error) {
+log?.warn?.("TOKEN_REFRESH", `JetBrains grazie-lite provisioning failed: ${error.message}`);
+return null;
+}
+}
+export async function refreshJetBrainsToken(refreshToken, credentials, log) {
+if (!refreshToken) return null;
+return dedupRefresh("jetbrains", refreshToken, async () => {
+try {
+const response = await fetch(JETBRAINS_TOKEN_URL, {
+method: "POST",
+headers: { "Content-Type": "application/x-www-form-urlencoded", Accept: "application/json" },
+body: new URLSearchParams({
+grant_type: "refresh_token",
+client_id: JETBRAINS_CLIENT_ID,
+refresh_token: refreshToken,
+}),
+signal: AbortSignal.timeout(15000),
+});
+if (!response.ok) {
+const errorText = await response.text();
+log?.error?.("TOKEN_REFRESH", "Failed to refresh JetBrains token", {
+status: response.status,
+error: errorText,
+});
+return null;
+}
+const tokens = await response.json();
+if (!tokens?.access_token) return null;
+// Re-provision the grazie JWT from the fresh id_token (fall back to the
+// previous one when the refresh grant does not mint a new id_token).
+const idToken = tokens.id_token || credentials?.idToken || null;
+const grazieJwt = idToken ? await provisionGrazieLiteJwt(idToken, log) : null;
+return {
+accessToken: grazieJwt || tokens.access_token,
+idToken: tokens.id_token || credentials?.idToken || null,
+grazieJwt: grazieJwt || credentials?.providerSpecificData?.grazieJwt || null,
+refreshToken: tokens.refresh_token || refreshToken,
+expiresIn: tokens.expires_in || 3600,
+};
+} catch (error) {
+log?.error?.("TOKEN_REFRESH", `Error refreshing JetBrains token: ${error.message}`);
+return null;
+}
+}, log);
 }
 
 // Windsurf apiKey is the long-lived terminal credential (no OAuth2 refresh_token
