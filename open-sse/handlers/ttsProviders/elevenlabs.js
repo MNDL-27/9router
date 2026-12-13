@@ -19,7 +19,34 @@ export async function fetchElevenLabsVoices(apiKey) {
   const voices = (data.voices || []).map((v) => ({ ...v, lang: v.labels?.language || "en" }));
   _voicesCache.set(apiKey, { voices, time: now });
   return voices;
-}
+  }
+  const MODELS_TTL = 24 * 60 * 60 * 1000;
+  const _modelsCache = new Map(); // by API key
+  // Live TTS models from ElevenLabs (cached 24h). The route at
+  // src/app/api/media-providers/tts/elevenlabs/models/route.js falls back to the
+  // static TTS_MODELS_CONFIG list when this throws or returns an empty array.
+  export async function fetchElevenLabsModels(apiKey) {
+  if (!apiKey) throw new Error("ElevenLabs API key required");
+  const now = Date.now();
+  const cached = _modelsCache.get(apiKey);
+  if (cached && now - cached.time < MODELS_TTL) return cached.models;
+  const res = await fetch("https://api.elevenlabs.io/v1/models", {
+  headers: { "xi-api-key": apiKey, Accept: "application/json" },
+  });
+  if (!res.ok) throw new Error(`ElevenLabs models fetch failed: ${res.status}`);
+  const data = await res.json();
+  // Keep text-to-speech models only; normalize to the static config's shape.
+  const models = (Array.isArray(data) ? data : data.models || [])
+  .filter((m) => !m.task_categories || m.task_categories.includes("text-to-speech"))
+  .map((m) => ({
+  id: m.model_id || m.id,
+  name: m.display_name || m.name,
+  type: "tts",
+  description: m.description || undefined,
+  }));
+  _modelsCache.set(apiKey, { models, time: now });
+  return models;
+  }
 
 export default {
   async synthesize(text, model, credentials) {
