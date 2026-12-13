@@ -25,7 +25,7 @@ import { updateProviderCredentials } from "@/sse/services/tokenRefresh";
 import { resolveConnectionProxyConfig } from "@/lib/network/connectionProxy";
 import { capabilitiesFromServiceKind, getCapabilitiesForModel, aggregateComboCapabilities } from "open-sse/providers/capabilities.js";
 import { fetchSuggestedModelsServer, onlyFree } from "@/app/api/providers/suggested-models/filters.js";
-import { isOpencodeFreeModel } from "@/shared/utils/modelTier";
+import { isOpencodeFreeModel } from "@/shared/utils/modelTier.js";
 
 // Qoder shares one live resolver across intl (qoder) and CN (qdcn); the
 // credentials carry the provider id so qoderModels picks the right region's
