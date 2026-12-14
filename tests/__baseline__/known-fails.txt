@@ -55,6 +55,7 @@ tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default execu
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) glmcn → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) gweb → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) jetbrains → headers (apiKey / oauth)
+tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kfree → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kgw → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kimi → headers (apiKey / oauth)
 tests/translator/golden-url-header.test.js :: GOLDEN buildHeaders (default executor providers) kweb → headers (apiKey / oauth)
@@ -122,6 +123,7 @@ tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor 
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) glmcn → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) gweb → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) jetbrains → url (stream + non-stream)
+tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) kfree → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) kgw → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) kweb → url (stream + non-stream)
 tests/translator/golden-url-header.test.js :: GOLDEN buildUrl (default executor providers) lightning → url (stream + non-stream)
@@ -390,3 +392,4 @@ tests/unit/zcode-provider.test.js :: zcode executor folds system-role messages i
 tests/unit/zcode-provider.test.js :: zcode executor sends a UUIDv7 x-query-id like the desktop client
 tests/unit/zcode-provider.test.js :: zcode executor uses Bearer-only 3.16.3 auth and injects the ZCode system prompt for the start lane
 tests/unit/zcode-provider.test.js :: zcode plan selection mints a project access token for an active coding plan
+tests/unit/zed-native-auth.test.js :: criterion L - decrypt failure errors the session but keeps the server wrong-key token → session error, listener survives for the live attempt
